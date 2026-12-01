@@ -1,59 +1,49 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-5-5",
+  "defaultModel": "claude-fable-5-2",
   "packages": [
     "npm:billion-context",
     "npm:@juicesharp/rpiv-todo",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@juicesharp/rpiv-btw",
-    {
-      "source": "npm:@dietrichgebert/ponytail",
-      "extensions": [],
-      "skills": ["ponytail-audit", "ponytail-debt", "ponytail-review"]
-    },
+    "npm:@dietrichgebert/ponytail",
     "npm:@henryqw/pi-codegraph",
     "npm:pi-atelier",
     "npm:@ff-labs/pi-fff",
-    {
-      "source": "git:github.com/mattpocock/skills",
-      "skills": [
-        "grilling",
-        "grill-with-docs",
-        "domain-modeling",
-        "improve-codebase-architecture",
-        "codebase-design",
-        "writing-for-agents",
-        "to-questionnaire",
-        "handoff",
-        "wait-what",
-        "retro"
-      ]
-    },
+    "git:github.com/obra/superpowers",
     {
       "source": "git:github.com/ayghri/i-have-adhd",
       "skills": []
     },
     {
       "source": "git:github.com/kepano/obsidian-skills",
-      "skills": ["obsidian-cli", "obsidian-markdown"]
+      "skills": [
+        "obsidian-cli",
+        "obsidian-markdown"
+      ]
     },
-    {
-      "source": "git:github.com/JuliusBrussee/caveman",
-      "skills": ["skills/ultracave"]
-    }
+    "git:github.com/JuliusBrussee/caveman",
+    "git:github.com/canva-sdks/canva-skills"
   ],
   "theme": "system/system",
   "treeFilterMode": "default",
-  "defaultTools": ["+grep", "+find", "+ls"],
+  "defaultTools": [
+    "+grep",
+    "+find",
+    "+ls"
+  ],
   "warnings": {
     "anthropicExtraUsage": false
   },
   "modelThinkingLevels": {
-    "anthropic/claude-opus-5-5": "medium"
+    "anthropic/claude-fable-5-2": "high"
   },
   "hideThinkingBlock": true,
   "enableSkillCommands": true,
-  "showHardwareCursor": false
+  "showHardwareCursor": false,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-atelier\",\"scope\":\"user\"}": "0.22.0"
+  }
 }

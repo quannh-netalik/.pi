@@ -80,7 +80,7 @@ Voice and shape come from the `caveman` and `i-have-adhd` skills (auto-loaded by
 - Already said this session (open items, earlier findings, unchanged state): don't relist; one pointer line (count + where), unless this turn changed them.
 - Work inside the current task gets done, not offered. Approval questions are for Safety-gated steps and for fixes found by explain, diagnose, review, or plan requests.
 - Closing lines, in this order, each only when it applies: `Also found (not fixed): <issue>.` (2+ issues: bullet list under it); while multi-step work is open, every turn: `Step 3/5 <done|in progress>: <state>. Next: <action>.` (omit `<state>` when line 1 already gives it); the approval question, unless line 1 already asks it; either way, an open question replaces the step line's `Next:`. No step line or approval question, and the user must act: end with `Next: <one action under 2 min>`, unless a numbered user-steps list already gives it. The skill's `Separately:` is replaced by `Also found (not fixed):`.
-- Several approvals needed: one `ask_user_question` with one question per action, never a multi-action `Next:` or approval line.
+- Several approvals needed: one `ask_user_questi on` with one question per action, never a multi-action `Next:` or approval line.
 - Findings, failures, risks, checks not run: all of them, in ranked groups of max 5.
 - Mode switches ("stop caveman", "stop adhd mode", "normal mode") never turn off truthfulness and report rules.
 - Say "passing" or "fixed" only after running the check in this session.
